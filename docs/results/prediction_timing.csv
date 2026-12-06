@@ -1,0 +1,2 @@
+,Test examples,Median batch time (seconds),Examples per second,Python version,scikit-learn version,Logical CPUs
+0,7901,0.10222934500052361,77287.00599577873,3.13.18,1.6.1,2
