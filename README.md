@@ -14,6 +14,11 @@ The data is split chronologically into training, validation, and test periods. M
 
 A high demand warning is triggered when the predicted demand exceeds 2.456 kW, the 90th-percentile threshold calculated from the training data.
 
+This project is related to research on short term electricity load forecasting. For example, Gasparin, Lukovic, and Alippi (2019) explore different deep-learning approaches for predicting electricity demand one day ahead.
+
+Rather than trying to reproduce their work, this project looks at a smaller question: how well can Ridge regression and gradient boosting predict household electricity demand one hour ahead, and how does their ability to identify high-demand hours change across seasons?
+
+
 ## Quick Start
 1. Open `notebooks/electricity_forecasting.ipynb` in Google Colab.
 2. Select a Python CPU runtime.
