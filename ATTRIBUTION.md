@@ -12,6 +12,11 @@ License: Creative Commons Attribution 4.0 International.
 I downloaded the original measurements and prepared the hourly
 dataset and forecasting features used in this project.
 
+## Research Paper Reference
+Gasparin, A., Lukovic, S., & Alippi, C. (2019).
+Deep Learning for Time Series Forecasting: The Electric Load Case.
+https://arxiv.org/abs/1907.09207
+
 ## Software
 
 - pandas: data loading and preparation.
