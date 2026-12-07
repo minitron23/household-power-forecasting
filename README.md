@@ -27,8 +27,8 @@ Rather than trying to reproduce their work, this project looks at a smaller ques
 The notebook downloads the public dataset automatically, prepares the data, trains the models, and generates the evaluation results.
 
 ## Video Links
-- Project demo: recording pending.
-- Technical walkthrough: recording pending.
+- Project demo: [4:32](https://drive.google.com/file/d/1GI0v5Rp9-vhAlEbkYR8i23H24yMhOUmT/view?usp=sharing)
+- Technical walkthrough: [9:44](https://drive.google.com/file/d/1_xXCSd1C2k4qJ-3VZOK0TS4DWtipKHs9/view?usp=sharing)
 
 ## Evaluation
 The data is split chronologically:
